@@ -107,7 +107,7 @@ GEDANKEN was John Reynolds's experimental language exploring procedural and type
 ### [Generalizations of Programming Languages](https://en.wikipedia.org/wiki/Programming_language)
 Kay describes a recurring pattern in which language designers try to generalize beyond special-purpose mechanisms toward smaller, more powerful kernels of expression.
 
-### [GENIE](https://en.wikipedia.org/wiki/Project_GENIE)
+### [GENIE](https://en.wikipedia.org/wiki/Berkeley_Timesharing_System)
 GENIE was a UC Berkeley time-sharing project associated with Butler Lampson and others. Kay cites it for operating-system ideas that influenced object memory and virtual-memory thinking.
 
 ### [GRAIL](https://en.wikipedia.org/wiki/GRAIL)
@@ -200,7 +200,7 @@ The Apple Newton was a personal digital assistant from Apple. It is relevant as 
 ### [NLS (oN-Line System)](https://en.wikipedia.org/wiki/NLS_(computer_system))
 NLS was Douglas Engelbart's oN-Line System, demonstrating hypertext, collaboration, the mouse, windows, outlining, and interactive knowledge work before PARC.
 
-### [NoteTaker](https://en.wikipedia.org/wiki/NoteTaker)
+### [NoteTaker](https://en.wikipedia.org/wiki/Xerox_NoteTaker)
 The NoteTaker was a portable Xerox PARC computer prototype that ran Smalltalk. It was one of the clearest attempts to realize part of the Dynabook vision in hardware.
 
 ### [Object-Oriented Design Principles](https://en.wikipedia.org/wiki/Object-oriented_design)
