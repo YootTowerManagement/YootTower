@@ -50,7 +50,7 @@ A bitmapped display represents screen pixels directly in memory. This was essent
 ### [Bytecode](https://en.wikipedia.org/wiki/Bytecode)
 Bytecode is a compact instruction representation executed by an interpreter or virtual machine. Smalltalk systems used bytecodes to make object-oriented execution portable and efficient across different hardware.
 
-### [CAL-TSS](https://en.wikipedia.org/wiki/CAL-TSS)
+### [CAL-TSS](https://doi.org/10.1145/360051.360074)
 CAL-TSS was a capability-based time-sharing system developed at UC Berkeley. Butler Lampson's talk about CAL-TSS influenced Kay's thinking about protection, capabilities, and object references.
 
 ### [Capability Operating Systems](https://en.wikipedia.org/wiki/Capability-based_security)
@@ -80,7 +80,7 @@ Dataless programming emphasizes declarations, relations, or rules rather than ex
 ### [Dynabook](https://en.wikipedia.org/wiki/Dynabook)
 The Dynabook was Alan Kay's concept for a portable personal computer for children of all ages. It connected hardware, networking, media, and object-oriented software into a vision of personal dynamic media.
 
-### [Dynamic Modeling](https://en.wikipedia.org/wiki/Dynamic_system_simulation)
+### [Dynamic Modeling](https://en.wikipedia.org/wiki/Dynamic_simulation)
 Dynamic modeling uses computational models to explore systems that change over time. Smalltalk's interactive graphics and object model made it especially suitable for this kind of exploratory simulation.
 
 ### East Coast vs West Coast

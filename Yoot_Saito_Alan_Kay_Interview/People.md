@@ -50,7 +50,7 @@ Steve Capps worked on the original Macintosh, including its user interface, and 
 
 Capps also led the development of the Apple Newton PDA and later contributed to Microsoft's Internet Explorer. Beyond his technical contributions, he has been an innovator in online and mobile payment systems through his work with PayNearMe, holding over 65 patents across various technology domains. His efforts consistently focus on making digital technology more accessible and user-friendly.
 
-### [Steve Carr (University of Utah)](https://en.wikipedia.org/wiki/Computer_Systems_Laboratory_(University_of_Utah))
+### [Steve Carr (University of Utah)](https://en.wikipedia.org/wiki/University_of_Utah_School_of_Computing)
 Steve Carr is mentioned by Kay among the people whose work or presence influenced the early research environment around graphics, personal computing, and Smalltalk.
 
 ### [Ed Cheadle (Flex Machine Project, Memcor, Montec Corporation, University of Utah)](https://en.wikipedia.org/wiki/University_of_Utah_School_of_Computing#Programming_Languages_and_Personal_Computers)
