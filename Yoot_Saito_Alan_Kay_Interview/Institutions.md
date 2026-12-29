@@ -38,7 +38,7 @@ SRI (founded 1946, Menlo Park) is where Douglas Engelbart's Augmentation Researc
 The University of Utah's computer science program was a major ARPA-funded center for computer graphics and interactive computing. Alan Kay studied there and encountered Sketchpad, Simula, and the research community that shaped his later work on the Flex Machine, Dynabook, and Smalltalk.
 
 ### USAF ATG
-In Kay's HOPL slide "General Landscape of the Sixties," "USAF ATG" labels the source of the Burroughs 220 file format that first showed him representation independence (wrapping). Kay describes it in the paper as the work of an unknown designer at an Air Training Command installation, ca. 1961: files carried their own access procedures, giving a procedural interface to the data. Kay later abstracted this into the idea of representation independence.
+On Kay's HOPL slide of the ideas of the sixties, "USAF ATG" labels the source of the Burroughs 220 file format that first showed him representation independence (wrapping). Kay describes it in the paper as the work of an unknown designer at an Air Training Command installation, ca. 1961: files carried their own access procedures, giving a procedural interface to the data. Kay later abstracted this into the idea of representation independence.
 
 ### [Xerox Data Systems](https://en.wikipedia.org/wiki/Scientific_Data_Systems)
 Xerox Data Systems (XDS) was Xerox's computer division, formed after it bought Scientific Data Systems in 1969. In the PARC story, XDS is why Xerox pushed researchers toward the SDS Sigma line and balked at buying a PDP-10 from a competitor (DEC).

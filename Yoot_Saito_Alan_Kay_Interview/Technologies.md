@@ -9,7 +9,7 @@ The Actor model is a mathematical model of concurrent computation introduced by 
 ALGOL is a family of imperative programming languages developed in the late 1950s and 1960s. It influenced later language design, including Simula, Pascal, and the control-structure thinking behind Smalltalk.
 
 ### [ALGOL 68](https://en.wikipedia.org/wiki/ALGOL_68)
-ALGOL 68 was a successor to ALGOL 60 with richer data structures and a more ambitious type system. Alan Kay discusses the broader post-ALGOL language landscape as part of the background for Smalltalk.
+ALGOL 68 was a successor to ALGOL 60 with richer data structures and a more ambitious type system. Kay names it among the post-ALGOL languages in Smalltalk's background.
 
 ### [Alto Operating System](https://en.wikipedia.org/wiki/Xerox_Alto)
 The Alto operating environment was developed with the Xerox Alto and supported the interactive graphical software work at PARC. It helped make the Alto a practical personal workstation rather than just a hardware prototype.
@@ -24,7 +24,7 @@ The AMD 2901 was a 4-bit bit-slice processor from the Am2900 family. Kay mention
 Kay uses the contrast between American and European computing cultures as historical context for different approaches to systems, languages, and research institutions.
 
 ### [APL](https://en.wikipedia.org/wiki/APL_(programming_language))
-APL, developed by Kenneth Iverson, is known for concise array-oriented notation. It belongs to the 1960s language landscape that Kay surveys when describing the intellectual background of Smalltalk.
+APL, developed by Kenneth Iverson, is known for concise array-oriented notation. Kay names it among the 1960s languages behind Smalltalk.
 
 ### [ARPANET](https://en.wikipedia.org/wiki/ARPANET)
 ARPANET was the packet-switching network funded by ARPA and a direct predecessor of the Internet. In the PARC story, compatibility with ARPANET machines shaped debates over whether to use PDP-10 systems or Xerox hardware.
@@ -156,7 +156,7 @@ The LINC was a 1960s laboratory computer designed by Wes Clark for biomedical re
 Lisp is a family of symbolic programming languages created by John McCarthy. Its ideas about recursion, code as data, garbage collection, and compact semantic kernels influenced Kay's thinking.
 
 ### [Lisp Machines](https://en.wikipedia.org/wiki/Lisp_machine)
-Lisp machines were workstations designed to run Lisp efficiently. They are part of the later landscape of specialized personal workstations and dynamic programming environments.
+Lisp machines were workstations designed to run Lisp efficiently. Like the Alto, they were personal workstations built to run a dynamic language well.
 
 ### [LOGO Programming Language](https://en.wikipedia.org/wiki/Logo_(programming_language))
 LOGO is an educational programming language associated with Seymour Papert and turtle graphics. Its work with children strongly influenced Kay's educational vision for the Dynabook and Smalltalk.
