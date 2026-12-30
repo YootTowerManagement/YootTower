@@ -10,7 +10,7 @@ Ronald M. Baecker is known for his 1969 MIT Ph.D. thesis on interactive computer
 Robert Balzer is listed by Kay among the people and systems whose influence is difficult to fully allocate in a compact history of Smalltalk and object-oriented programming.
 
 ### [Bob Barton (State University of Iowa, University of Utah, Burroughs Corporation)](https://en.wikipedia.org/wiki/Robert_S._Barton)
-Bob Barton, a significant figure in early computing, is best known for his work at Burroughs Corporation on the B5000 computer. He pioneered innovative approaches to software architecture, including stack mechanisms and a unique method of handling subroutine calls and returns. His 1961 work on the functional design of digital computers advanced computer architecture, emphasizing stack machines that are inherently easier to compile for than traditional accumulator-based designs.
+Bob Barton designed the Burroughs B5000 (1961), a stack machine built to run ALGOL, with descriptors that said what kind of thing each word held. Kay was his student at Utah, and counts the B5000 among the ideas behind objects. His 1968 talk at the Alta ski lodge is in Kay's timeline.
 
 Barton's philosophy greatly influenced object-oriented programming, advocating for a deep understanding and revision of hardware to support software development better. He argued against the notion that hardware should constrain software design, famously stating, "Hardware is really just software crystallized early."
 
@@ -36,7 +36,7 @@ Alan Borning created ThingLab, a constraint-oriented simulation laboratory imple
 Bill Bowman is listed in the Smalltalk acknowledgments among people from other PARC groups who assisted the project.
 
 ### [Stewart Brand (Stanford University, Rolling Stone, Whole Earth Catalog, Long Now Foundation)](https://en.wikipedia.org/wiki/Stewart_Brand)
-Stewart Brand, known for his work with Rolling Stone, Stanford University, the Whole Earth Catalog, and the Long Now Foundation, published a 1972 article on Xerox PARC that brought significant attention to the innovative work being done there, influencing Xerox's perception of PARC's projects.
+Stewart Brand made the Whole Earth Catalog and later the Long Now Foundation. His 1972 Rolling Stone article on Xerox PARC, "Spacewar," caused a furor at Xerox headquarters, which then kept the Learning Research Group from publishing until 1975.
 
 ### [Jerome Bruner (Duke University, Harvard University, University of Oxford, New York University)](https://en.wikipedia.org/wiki/Jerome_Bruner)
 Jerome Bruner is mentioned by Alan Kay as one of the thinkers whose work helped shape the educational and cognitive background for personal computing and Smalltalk.
@@ -54,7 +54,7 @@ Capps also led the development of the Apple Newton PDA and later contributed to 
 Steve Carr is mentioned by Kay among the people whose work or presence influenced the early research environment around graphics, personal computing, and Smalltalk.
 
 ### [Ed Cheadle (Flex Machine Project, Memcor, Montec Corporation, University of Utah)](https://en.wikipedia.org/wiki/University_of_Utah_School_of_Computing#Programming_Languages_and_Personal_Computers)
-Ed Cheadle, a hardware engineer from the Flex Machine Project, Memcor, Montec Corporation, and the University of Utah, collaborated with Alan Kay to design the FLEX machine. Their work aimed to create a personal computer that was user-friendly and capable of running high-level languages.
+Ed Cheadle was the hardware engineer Kay worked with at Utah on the FLEX machine (1967-69), a desktop computer meant to be programmed by its owner in a high-level language.
 
 In early 1967, through an introduction by Dave Evans, Kay met Cheadle, a hardware expert from a local aerospace company. Together, they worked on the Flex Machine, focusing on building a computer for non-computer professionals with user-friendly programming in higher-level languages like BASIC and JOSS.
 
@@ -76,7 +76,7 @@ Ole-Johan Dahl, with Kristen Nygaard at the Norwegian Computing Center, created 
 Barbara Deutsch is listed in the Smalltalk acknowledgments among students involved with the project at Xerox PARC.
 
 ### [L. Peter Deutsch (UC Berkeley, Xerox PARC, Sun Microsystems)](https://en.wikipedia.org/wiki/L._Peter_Deutsch)
-L. Peter Deutsch, known for his work at UC Berkeley, Xerox PARC, and Sun Microsystems, made significant contributions to the development of early virtual machines and the Smalltalk project. At Xerox PARC (1971-1986), he redesigned the bytecode instruction set, rewrote the compiler, and created the ChangeList. He was the principal designer of "PS" (PortableSmalltalk), the first modern on-the-fly-compiling virtual machine, and "HPS" (HighlyPortableSmalltalk), its retargetable successor.
+L. Peter Deutsch worked at UC Berkeley, Xerox PARC (1971-1986) and Sun. At PARC he redesigned Smalltalk's bytecode instruction set, rewrote the compiler, and created the ChangeList. He was the principal designer of "PS" (PortableSmalltalk), the first modern on-the-fly-compiling virtual machine, and "HPS" (HighlyPortableSmalltalk), its retargetable successor.
 
 Deutsch also wrote "Ghostscript," the GNU PostScript implementation, first publicly released as version 1.0 in 1988. Earlier, he created the first interactive Lisp interpreter for the PDP-1 and implemented the TracLanguage with Calvin Mooers. With Allan Schiffman, he co-authored the landmark paper "Efficient Implementation of the Smalltalk-80 System" in 1984.
 
@@ -142,7 +142,7 @@ Laura Gould is mentioned by Kay among the people whose contributions or influenc
 Susan Hammett, another child intern at Xerox PARC, was involved with the Smalltalk project at the age of 12. Her participation highlights the project's focus on educational objectives and its commitment to developing programming environments that are accessible and engaging for young users.
 
 ### [Carl Hewitt (MIT AI Lab, Keio University, Stanford University)](https://en.wikipedia.org/wiki/Carl_Hewitt)
-Carl Hewitt was an influential American computer scientist, born in 1944 and passing away in 2022. He earned his PhD in mathematics from MIT in 1971 under the guidance of notable advisors such as Seymour Papert, Marvin Minsky, and Mike Paterson. Hewitt's early career was marked by his design of the Planner programming language and the development of the actor model of concurrent computation. The Planner language, part of his doctoral research, introduced procedural plans as a method for automated planning and influenced several areas of AI and programming languages, including Smalltalk and various AI research languages.
+Carl Hewitt (1944-2022) designed PLANNER, the programmable logic system behind Winograd's SHRDLU, and later the Actor model of concurrent computation. He earned his PhD at MIT in 1971 with Seymour Papert, Marvin Minsky and Mike Paterson. Kay built languages on PLANNER's pattern matching, and says the Actor model grew in part from his 1972 Smalltalk talk at the MIT AI Lab.
 
 Hewitt's actor model, first introduced in 1973, has been a cornerstone in the field of concurrent and distributed systems, shaping the development of programming languages like Scheme and influencing the π-calculus. His work spanned over three decades at MIT's Artificial Intelligence Lab and included contributions to logic programming, concurrent programming, and the philosophical underpinnings of inconsistency robustness—a concept that deals with managing inconsistent information within systems.
 
@@ -168,7 +168,7 @@ Steve Jobs, co-founder of Apple, visited Xerox PARC in 1979 and saw the Smalltal
 Ted Kaehler was a member of the Learning Research Group at Xerox PARC and worked on Smalltalk, including its virtual memory (OOZE) and later versions. He was part of the hallway conversation that led to the Smalltalk-72 "page of code" bet, and later worked with Kay at Apple and Disney.
 
 ### [Alan Kay (University of Colorado at Boulder, University of Utah, Xerox PARC, Atari, Apple, Viewpoints Research Institute)](https://en.wikipedia.org/wiki/Alan_Kay)
-Alan Kay led the Learning Research Group at Xerox PARC from 1970 to 1976, where his group created Smalltalk. He coined the term "object-oriented programming" and proposed the Dynabook, a notebook-sized personal computer for children of all ages. Kay's earlier Flex Machine (with Ed Cheadle) and the ideas he took from Simula, Sketchpad, LISP, and Papert's LOGO fed into that work. He was chief scientist at Atari (1981-1984) and an Apple Fellow (from 1984), and later worked at Disney and founded Viewpoints Research Institute. He won the 2003 Turing Award. His emphasis throughout is on computing as a medium for learning.
+Alan Kay led the Learning Research Group at Xerox PARC from 1970 until he left for Atari in 1981; his group created Smalltalk. He coined the term "object-oriented programming" and proposed the Dynabook, a notebook-sized personal computer for children of all ages. Kay's earlier Flex Machine (with Ed Cheadle) and the ideas he took from Simula, Sketchpad, LISP, and Papert's LOGO fed into that work. He was chief scientist at Atari (1981-1984) and an Apple Fellow (from 1984), and later worked at Disney and founded Viewpoints Research Institute. He won the 2003 Turing Award. His emphasis throughout is on computing as a medium for learning.
 
 ### [Ralph Kimball (Xerox PARC, Metaphor)](https://en.wikipedia.org/wiki/Ralph_Kimball)
 Ralph Kimball is listed in the Smalltalk acknowledgments among people from other PARC groups who assisted the project.
@@ -213,7 +213,7 @@ Sherri McLoughlin is thanked by Kay for help getting the materials together for 
 Marshall McLuhan was a Canadian communication theorist known for "the medium is the message" and "the global village." Kay cites McLuhan for the idea that a new medium reshapes how its users think, which underpins Kay's argument that the computer is a new medium and that learning to use it means taking on its way of thinking.
 
 ### [Diana Merry-Shapiro (Xerox PARC)](https://en.wikipedia.org/wiki/Diana_Merry)
-Diana Merry was a member of the Learning Research Group at Xerox PARC and one of the first women to work as a Smalltalk programmer there. She worked with Dan Ingalls on the BitBLT bitmap operation and on Smalltalk's text and windowing code.
+Diana Merry was a member of the Learning Research Group at Xerox PARC. She worked with Dan Ingalls on the BitBLT bitmap operation and on Smalltalk's text and windowing code.
 [Casa Susanna official trailer](https://www.youtube.com/watch?v=5sTUaO3PNkQ) gives cultural context for Diana Merry-Shapiro's later life and public history.
 [CASA SUSANNA](https://www.hammertonail.com/reviews/casa-susanna/) reviews the documentary context around Diana Merry-Shapiro.
 [Culture Mix coverage tagged Diana Merry-Shapiro](https://culturemixonline.com/tag/diana-merry-shapiro/) collects related coverage about Diana Merry-Shapiro.
@@ -240,7 +240,7 @@ George Pake, a physicist and former Washington University provost, founded and d
 [Xerox PARC - CHM Revolution](https://www.computerhistory.org/revolution/input-output/14/348) summarizes PARC's laser-printer and office-system context under George Pake's leadership.
 
 ### [Seymour Papert (MIT, University of Geneva, University of Paris, National Physical Laboratory)](https://en.wikipedia.org/wiki/Seymour_Papert)
-Seymour Papert, a significant figure at MIT and a pioneer in the integration of technology and education, collaborated closely with Marvin Minsky and Alan Kay, influencing major developments in educational technology and artificial intelligence. Through his partnership with Minsky, Papert co-developed the Logo programming language in the late 1960s, aiming to enhance the computational thinking and problem-solving skills of children. This language featured the innovative "Logo Turtle," a ground-breaking tool that enabled children to program a small robotic device, fostering an interactive learning environment. Papert's work not only facilitated direct engagement with complex ideas but also democratized access to programming, reflecting his commitment to using technology to empower learners.
+Seymour Papert came to MIT from Jean Piaget's lab in Geneva and co-directed the AI Lab with Marvin Minsky. With Wally Feurzeig and Cynthia Solomon at BBN he created LOGO (1967), and later the turtle, a robot children programmed to draw. Kay's 1968 visit, seeing children program in LOGO, told him who the Dynabook was for.
 
 Papert's constructionism, built on Piaget, shaped Kay's aim for the Dynabook: a machine children program to build and explore their own models. Kay has said that seeing LOGO and children programming at MIT was the moment he saw what personal computing was for.
 
@@ -325,7 +325,7 @@ Daniel Swinehart is mentioned by Kay among the broader group of researchers conn
 Bob Taylor ran the ARPA Information Processing Techniques Office in the 1960s, where he initiated the ARPANET, and then led the Computer Science Laboratory at Xerox PARC. He funded and managed people rather than projects, and in January 1971 recruited most of the Berkeley Computer Corporation group (Lampson, Thacker, Deutsch, and others) to PARC. In the interview Kay credits Taylor's hands-off approach for the freedom that produced the Alto and Smalltalk.
 
 ### [Warren Teitelman (Caltech, MIT, BBN, Xerox PARC)](https://en.wikipedia.org/wiki/Warren_Teitelman)
-Warren Teitelman was a key Lisp and interactive-programming researcher. Kay lists him among the figures whose work shaped the intellectual background of Smalltalk.
+Warren Teitelman built Interlisp's programming environment, with DWIM ("Do What I Mean") and undo, at BBN and then Xerox PARC. Kay lists him among the people around Smalltalk's beginnings.
 
 ### [Bonnie Tenenbaum (Stanford University, Xerox PARC)](https://worrydream.com/EarlyHistoryOfSmalltalk/)
 Bonnie Tenenbaum is listed in the Smalltalk acknowledgments as involved with the project at Xerox PARC in 1972.
@@ -346,7 +346,7 @@ Chuck Thacker was the lead hardware designer of the Xerox Alto, the machine that
 Bill Vitic is mentioned in Kay's account of the 1972 PARC bet over whether Chuck Thacker could build an entire machine in three months.
 
 ### [John Warnock (University of Utah, IBM, Xerox PARC, Adobe Systems)](https://en.wikipedia.org/wiki/John_Warnock)
-John Warnock, later co-founder of Adobe, is mentioned by Kay among the broader community of researchers and system builders around PARC and interactive computing.
+John Warnock studied at Utah with Kay's generation, worked at Evans & Sutherland and Xerox PARC, and co-founded Adobe, where he made PostScript.
 
 ### van Weingarten (Unknown)
 Van Weingarten is an unverified transcript name connected with Euler-era programming-language simplification. Check this against the audio or source transcript before treating it as confirmed.

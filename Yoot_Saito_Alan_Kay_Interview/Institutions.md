@@ -10,22 +10,22 @@ ARPA (now DARPA) funded much of 1960s US interactive-computing research, includi
 Kay was chief scientist at Atari from 1981 to 1984, after leaving Xerox PARC and before joining Apple.
 
 ### [Burroughs Corporation](https://en.wikipedia.org/wiki/Burroughs_Corporation)
-Mentioned by Alan Kay as the workplace of Bob Barton, who influenced early computing with the development of stack machines.
+Bob Barton designed the Burroughs B5000 there, a stack machine built to run ALGOL, with hardware protection and procedures as its unit of code. Kay met it in the Air Force and at Utah, and lists it among the ideas behind objects.
 These machines were crucial in the evolution of computing due to their ease of compiling high-level language code.
 
 ### [Data General](https://en.wikipedia.org/wiki/Data_General)
-Data General is noted for its development of the Nova, a series of minicomputers that were among the first to offer powerful computing capabilities at a lower cost.
+Data General made the Nova minicomputer. Kay's plan for the first kid experiments at PARC was character generators hooked to Novas, and Chuck Thacker set out to build a machine ten times as fast as a Nova: the Alto.
 The Nova's design influenced Alan Kay's development work at Xerox PARC and was considered for acceleration in computing capabilities.
 
 ### [MACWORLD Japan](https://en.wikipedia.org/wiki/Macworld/iWorld)
 MACWORLD Japan was a Japanese Apple-focused magazine. Yoot Saito conducted the Alan Kay interview for a special issue connected with the Macintosh anniversary.
 
 ### [MIT (Massachusetts Institute of Technology)](https://en.wikipedia.org/wiki/Massachusetts_Institute_of_Technology)
-MIT is where Ivan Sutherland developed Sketchpad, an early graphical interface that influenced subsequent generations of graphical computing research.
+Ivan Sutherland wrote Sketchpad for his MIT thesis in 1963, on the TX-2 at MIT's Lincoln Laboratory. MIT's AI Lab was also home to Marvin Minsky, Seymour Papert's LOGO, and Carl Hewitt's PLANNER, which Kay drew on.
 MIT's environment fostered significant technological innovations that contributed broadly to the field of computing.
 
 ### [National Institutes of Health (NIH)](https://en.wikipedia.org/wiki/National_Institutes_of_Health)
-The NIH funded part of Wes Clark's work on the LINC machine, one of the earliest personal computers, which was designed to meet the needs of biomedical research.
+The NIH paid part of Wes Clark's grant for the LINC, the 1962 laboratory machine that biomedical researchers assembled and ran themselves, which Kay counts as one of the first personal computers.
 This support highlights the NIH's role in fostering technological innovation that intersects with public health research.
 
 ### [National Science Foundation (NSF)](https://en.wikipedia.org/wiki/National_Science_Foundation)
@@ -44,4 +44,4 @@ On Kay's HOPL slide of the ideas of the sixties, "USAF ATG" labels the source of
 Xerox Data Systems (XDS) was Xerox's computer division, formed after it bought Scientific Data Systems in 1969. In the PARC story, XDS is why Xerox pushed researchers toward the SDS Sigma line and balked at buying a PDP-10 from a competitor (DEC).
 
 ### [Xerox PARC (Palo Alto Research Center)](https://en.wikipedia.org/wiki/PARC_(company))
-Xerox founded the Palo Alto Research Center in 1970 (Xerox donated it to SRI International in 2023). PARC's Computer Science Lab, under Bob Taylor, built the Alto, Ethernet, the laser printer, and the graphical-interface conventions Kay's group used for Smalltalk. Kay's Learning Research Group did its object-oriented and Dynabook work there from 1970 to 1976.
+Xerox founded the Palo Alto Research Center in 1970 (Xerox donated it to SRI International in 2023). PARC's Computer Science Lab, under Bob Taylor, built the Alto, Ethernet, the laser printer, and the graphical-interface conventions Kay's group used for Smalltalk. Kay's Learning Research Group did its object-oriented and Dynabook work there until he left for Atari in 1981.
